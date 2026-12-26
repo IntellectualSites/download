@@ -1,0 +1,39 @@
+name: Check site
+
+on:
+  pull_request:
+    branches: [gh-pages]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-site-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Can be deployed
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check pages, links and MD5s
+        run: python3 .github/scripts/check_site.py
+
+      - name: Check script syntax
+        run: for file in script/*.js; do node --check "$file" || exit 1; done
+
+      # The same build GitHub Pages runs when gh-pages is updated
+      - name: Build like GitHub Pages
+        uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697 # v1.0.13
+        with:
+          source: ./
+          destination: ./_site
+
+      - name: Compare the build with the repository
+        run: python3 .github/scripts/check_site.py --built _site

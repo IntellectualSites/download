@@ -1,105 +1,96 @@
-<HTML>
-    <HEAD>
-        <link rel="icon" href="icons/plots.png">
-        <TITLE>PlotSquared</TITLE>
-	<link rel="apple-touch-icon" href="https://i.imgur.com/fpctKGy.png" />
-        <meta name="description" content="The best plot plugin available for Minecraft." />
-        <meta property="og:site_name" content="PlotSquared" />
-        <meta property="og:image" content="https://i.imgur.com/fpctKGy.png" />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://intellectualsites.github.io/download/plots.html" />
-        <meta property="og:title" content="PlotSquared" />
-        <meta property="og:description" content="The best plot plugin available for Minecraft." />
-        <meta name="theme-color" content="#46B739">
-        <meta name="msapplication-TileColor" content="#46B739">
-        <link rel="stylesheet" type="text/css" href="style/default.css">
-        <link rel="stylesheet" type="text/css" href="style/plots.css">
-        <style>
-</style>
-<script src="script/plots.js"></script>
-<script src="script/default.js"></script>
-    </HEAD>
-    <BODY>
-        <div id=nav>
-            <a class="navbar-brand"> Navigation: </a>
-            <div id=button><a class=navlink href="https://intellectualsites.github.io/download/">Home </a></div>
-            <div id=button><a class=navlink target="_blank" target="_blank" href="https://www.spigotmc.org/resources/77506/">Spigot </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://github.com/IntellectualSites/PlotSquared-Documentation/wiki/">Wiki </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://github.com/IntellectualSites/PlotSquared/issues/new/choose">Report Issue </a></div>
-            <div id=button><a class=navlink target="_blank" href="http://plotsquared.com/">Website</a></div>
-            <div id=button><a class=navlink target="_blank" href="https://discord.gg/intellectualsites">Discord </a></div>
-            <a target="_blank" href="https://discord.gg/intellectualsites"><img defer-src="https://img.shields.io/discord/268444645527126017.svg?style=flat-square&maxAge=3600&colorB=7289DA"/></a>
-        </div>
-        <div id=banner data-text="PLOTSQUARED">PLOTSQUARED</div>
-        <h1>
-            <div class="goo" style="background:#CCC">
-                <div class="b-select-wrap">
-                    <select id="version_select" name="nameValueSelect" class="b-select" onchange="generateLinks();"></select>
-                </div>
-                Select Version
-            </div>
-        </h1>
-        <div id="main">
-            <h2>
-            <ol>
-                <li>
-                    <h2>
-                        <div>Download PlotSquared (P2)</div>
-                    </h2>
-                    <h3 class="label script">Please ensure the correct platform & version is selected above.
-                        <br>
-                        Versions labeled as "Spigot" run on Paper as well.
-                        <br>
-                        Versions below 1.18.2 are classified as legacy and receive no support.
-                    </h3>
-                    <h3>
-                        <ul id="download">
-                            <noscript><li class="dlbutton"><a href="http://ci.athion.net/view/%20%20PlotSquared%20/">From ci.athion.net</li></noscript>
-                        </ul>
-                    </h3>
-                </li>
-                <li>
-                    <h2>
-                        <div>Download any optional dependencies</div>
-                    </h2>
-                </li>
-                <h3>
-                    <ul id="dependencies">
-						<noscript><li class="dlbutton"><a href="https://intellectualsites.github.io/download/webinterface.html">PlotUpload - Web interface that supports multiple servers</li></noscript>
-						<noscript><li class="dlbutton"><a href="https://intellectualsites.github.io/download/plotwebphp.html">PlotWebPHP - Web interface that supports plot searching</li></noscript>
-                    </ul>
-                </h3>
-                <li>
-                    <h2>
-                        <div>Configure the plugin + Give players the required permissions</div>
-                    </h2>
-                </li>
-                <h3>
-                    <ul>
-                        <li class="label">You can find the configs file at: <span id="config_path"></span>/PlotSquared/config/settings.yml</li>
-                        <li class="dlbutton"><a href="https://github.com/IntellectualSites/PlotSquared/wiki/Installation">See the installation instructions</a></li>
-                    </ul>
-                </h3>
-                <li>
-                    <h2>
-                        <div>If you have any questions, or just want to chat, you can join the Discord channel:</div>
-                    </h2>
-                    <ul>
-                        <iframe class="script" defer-src="https://discordapp.com/widget?id=268444645527126017&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>
-                    </ul>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>PlotSquared</title>
+    <link rel="icon" href="icons/plots.png">
+    <link rel="stylesheet" href="style/default.css">
+    <script src="script/verify.js" defer></script>
+</head>
+<body>
+<header>
+    <a class="brand" href="index.html"><img src="icons/i-s.jpg" alt="" width="28" height="28">IntellectualSites</a>
+    <nav>
+        <a href="https://github.com/IntellectualSites">GitHub</a>
+        <a href="https://discord.gg/intellectualsites">Discord</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<main>
+<h1>PlotSquared</h1>
+    <p><a class="button" href="https://www.spigotmc.org/resources/77506/">Download supported builds</a></p>
+    <div class="links">
+        <a href="https://github.com/IntellectualSites/PlotSquared">Source</a>
+        <a href="https://github.com/IntellectualSites/PlotSquared/issues">Issues</a>
+        <a href="https://plotsquared.com/">Website</a>
+        <a href="https://intellectualsites.gitbook.io/plotsquared">Docs</a>
+    </div>
 
-                </li>
-                <li>
-                    <h2>
-                        <noscript><li class="dlbutton"><a href="https://discord.gg/intellectualsites">#IntellectualSites @ Discord</a></li></noscript>
-                        <div>If you want to show your appreciation, donations or a constructive <a href="https://www.spigotmc.org/resources/13932/">review</a> are always welcome:</div>
-                    </h2>
-                    <ul>
-                        <li class="dlbutton"><a href="https://github.com/sponsors/IntellectualSites">Donate: GitHub Sponsors</a></li>
-                    </ul>
-                </li>
-            </ol>
-            <h2>
-        </div>
-    </BODY>
-</HTML>
+    <h2>Archive</h2>
+    <p class="notice"><strong>All builds shown here are unmaintained and unsupported.</strong> Check <a href="https://www.spigotmc.org/resources/77506/">Spigot</a> for supported builds and project info.</p>
+    <ul class="rows">
+        <li class="file">
+            <div>
+                <strong>Minecraft 1.13 - 1.14</strong>
+                <span class="muted">PlotSquared 4</span>
+            </div>
+            <a class="button secondary" href="https://www.spigotmc.org/resources/1177/" aria-label="Get PlotSquared 4 on Spigot">Get on Spigot</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Minecraft 1.8 - 1.12.2</strong>
+                <span class="muted">PlotSquared-Bukkit-3.823.jar, 1.5 MB</span>
+                <span class="muted">MD5 <code>e702755ac4ed5b63ce48f4c02e024335</code></span>
+            </div>
+            <a class="button secondary" href="artifacts/PlotSquared/PlotSquared-Bukkit-3.823.jar" aria-label="Download PlotSquared-Bukkit-3.823.jar" download>Download</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Nukkit</strong>
+                <span class="muted">PlotSquared-Nukkit-3.823.jar, 1.2 MB</span>
+                <span class="muted">MD5 <code>178ab445ac5700817df63291d89f1a3e</code></span>
+                <span class="muted">Needs <a href="fawe.html">FastAsyncWorldEdit</a> and <a href="https://github.com/fromgate/DbLib/releases/download/0.2.3/DbLib.jar">DbLib</a>.</span>
+            </div>
+            <a class="button secondary" href="artifacts/PlotSquared/PlotSquared-Nukkit-3.823.jar" aria-label="Download PlotSquared-Nukkit-3.823.jar" download>Download</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Sponge</strong>
+                <span class="muted">PlotSquared-Sponge-3.823.jar, 1.3 MB</span>
+                <span class="muted">MD5 <code>e929373d982bc6a3a81e8a95ff65c736</code></span>
+                <span class="muted">Needs <a href="fawe.html">FastAsyncWorldEdit</a>.</span>
+            </div>
+            <a class="button secondary" href="artifacts/PlotSquared/PlotSquared-Sponge-3.823.jar" aria-label="Download PlotSquared-Sponge-3.823.jar" download>Download</a>
+        </li>
+    </ul>
+
+    <h2>Add-ons</h2>
+    <ul class="plain">
+        <li><a href="holoplots.html">HoloPlots</a></li>
+        <li><a href="plot2dynmap.html">Plot2Dynmap</a></li>
+        <li><a href="plothider.html">PlotHider</a></li>
+        <li><a href="webinterface.html">Schematic web interface</a></li>
+        <li><a href="plotwebphp.html">PlotWebPHP</a> (unmaintained)</li>
+    </ul>
+
+    <h2>Add-ons for 1.8 - 1.12.2</h2>
+    <ul class="plain">
+        <li><a href="https://www.spigotmc.org/resources/plotrankup.1571">PlotRankup</a></li>
+        <li><a href="https://www.spigotmc.org/resources/redstoneclockpreventer-2.6678">RedstoneClockPreventer2</a></li>
+        <li><a href="https://www.spigotmc.org/resources/commandblock.12512">CommandBlock</a></li>
+        <li><a href="https://www.spigotmc.org/resources/biomegenerator.1663">BiomeGenerator</a></li>
+        <li><a href="https://www.spigotmc.org/resources/plotsquared-sg.3736">PlotSquaredSG</a></li>
+        <li><a href="https://www.spigotmc.org/resources/advplots-%CE%B2.1500">AdvPlots</a></li>
+        <li><a href="https://www.spigotmc.org/resources/basicplots.6901">BasicPlots</a></li>
+        <li><a href="https://www.spigotmc.org/resources/plotsquaredmg.8025">PlotSquaredMG</a></li>
+        <li><a href="https://www.spigotmc.org/resources/islandplots.9421">IslandPlots</a></li>
+    </ul>
+</main>
+<footer>
+    <a href="https://github.com/IntellectualSites/download">Source of this site</a>
+</footer>
+</body>
+</html>

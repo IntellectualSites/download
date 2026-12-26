@@ -1,93 +1,42 @@
-<HTML>
-    <HEAD>
-        <link rel="icon" href="icons/plots.png">
-        <TITLE>PlotWebPHP</TITLE>
-        <link rel="apple-touch-icon" href="https://i.imgur.com/eVsC0bj.png" />
-        <meta name="description" content="PlotWebPHP" />
-        <meta property="og:site_name" content="This piece of software is used to manage schematics for your PlotWorld (Required PlotSquared)" />
-        <meta property="og:image" content="https://i.imgur.com/eVsC0bj.png" />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://intellectualsites.github.io/download/plotwebphp.html" />
-        <meta property="og:title" content="PlotWebPHP" />
-        <meta property="og:description" content="This piece of software is used to manage schematics for your PlotWorld (Required PlotSquared)" />
-        <meta name="theme-color" content="#46B739">
-        <meta name="msapplication-TileColor" content="#46B739">
-        <link rel="stylesheet" type="text/css" href="style/default.css">
-        <link rel="stylesheet" type="text/css" href="style/plots.css">
-        <style>
-</style>
-<script src="script/plotwebphp.js"></script>
-<script src="script/default.js"></script>
-    </HEAD>
-    <BODY>
-        <div id=nav>
-            <a class="navbar-brand"> Navigation: </a>
-            <div id=button><a class=navlink href="https://intellectualsites.github.io/download/">Home </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://github.com/IntellectualSites/plotwebphp/blob/master/README.md">Wiki </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://github.com/IntellectualSites/plotwebphp/issues">Report Issue </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://github.com/IntellectualSites/plotwebphp">Source </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://discord.gg/intellectualsites">Discord </a></div>
-        </div>
-        <div id=banner data-text="PlotWebPHP">PlotWebPHP</div>
-        <h1>
-            <div class="goo" style="background:#CCC">
-                <div class="b-select-wrap">
-                    <select id="version_select" name="nameValueSelect" class="b-select" onchange="generateLinks();"></select>
-                </div>
-                Installation
-            </div>
-        </h1>
-        <div id="main">
-            <h2>
-                What is PlotWebPHP?
-                <br>
-                This piece of software is used to manage schematics for your PlotWorld.
-            <ol>
-                <li>
-                    <h2>
-                        <div>Download PlotSquared Expansion</div>
-                    </h2>
-                    <h3>
-                        <ul id="download">
-                            <noscript><li class="dlbutton"><a href="http://ci.athion.net/view/%20%20PlotSquared%20/">From ci.athion.net</li></noscript>
-                        </ul>
-                    </h3>
-                </li>
-                <li>
-                    <h2>
-                        <div>Configure PlotWebPHP</div>
-                    </h2>
-                </li>
-                <h3>
-                    <ul>
-                        <li class="label">The zip contains a README.md with setup instructions.</li>
-                    </ul>
-                </h3>
-                <h3>
-                    <ul id="dependencies">
-						<noscript><li class="dlbutton"><a href="https://github.com/IntellectualSites/plotupload/archive/master.zip">PlotUpload - Web interface that supports multiple servers</li></noscript>
-						<noscript><li class="dlbutton"><a href="https://github.com/IntellectualSites/plotwebphp/archive/master.zip">PlotWebPHP - Web interface that supports plot searching</li></noscript>
-                    </ul>
-                </h3>
-                <li>
-                    <h2>
-                        <div>If you have any questions, or just want to chat, you can join the Discord channel:</div>
-                    </h2>
-                    <ul>
-                        <iframe src="https://discordapp.com/widget?id=268444645527126017&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>
-                    </ul>
-                </li>
-                <li>
-                    <h2>
-                        <noscript><li class="dlbutton"><a href="https://discord.gg/intellectualsites">#IntellectualSites @ Discord</a></li></noscript>
-                        <div>If you want to show your appreciation, donations or a constructive <a href="https://www.spigotmc.org/resources/13932/">review</a> are always welcome:</div>
-                    </h2>
-                    <ul>
-                        <li class="dlbutton"><a href="https://github.com/sponsors/IntellectualSites">Donate: GitHub Sponsors</a></li>
-                    </ul>
-                </li>
-            </ol>
-            <h2>
-        </div>
-    </BODY>
-</HTML>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>PlotWebPHP</title>
+    <link rel="icon" href="icons/plots.png">
+    <link rel="stylesheet" href="style/default.css">
+</head>
+<body>
+<header>
+    <a class="brand" href="index.html"><img src="icons/i-s.jpg" alt="" width="28" height="28">IntellectualSites</a>
+    <nav>
+        <a href="https://github.com/IntellectualSites">GitHub</a>
+        <a href="https://discord.gg/intellectualsites">Discord</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<main>
+<h1>PlotWebPHP</h1>
+    <p class="lead">A web interface for managing schematics from your plot world. Requires PlotSquared.</p>
+    <div class="links">
+        <a href="https://github.com/IntellectualSites/plotwebphp/blob/master/README.md">Readme</a>
+        <a href="https://github.com/IntellectualSites/plotwebphp">Source</a>
+        <a href="https://github.com/IntellectualSites/plotwebphp/issues">Issues</a>
+    </div>
+    <p class="notice"><strong>PlotWebPHP is unmaintained and unsupported.</strong> Its repository is archived.</p>
+
+    <h2>Download</h2>
+    <ul class="downloads">
+        <li><a href="https://github.com/IntellectualSites/plotwebphp/archive/master.zip">Download PlotWebPHP</a></li>
+        <li><a href="plots.html">Download PlotSquared</a></li>
+    </ul>
+    <p>The zip contains a README.md with setup instructions.</p>
+</main>
+<footer>
+    <a href="https://github.com/IntellectualSites/download">Source of this site</a>
+</footer>
+</body>
+</html>

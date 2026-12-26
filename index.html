@@ -1,61 +1,148 @@
-<html>
-    <head>
-        <link rel="icon" href="icons/i-s.jpg">
-        <link rel="stylesheet" type="text/css" href="style/default.css">
-        <link rel="stylesheet" type="text/css" href="style/index.css">
-        <TITLE>IntellectualSites</TITLE>
-        <script src="script/default.js"></script>
-        <link rel="apple-touch-icon" href="https://i.imgur.com/GfyfMKM.png" />
-        <meta name="description" content="Download releases, dev builds and other prebuild jars of FastAsyncWorldEdit, PlotSquared and addons from here." />
-        <meta property="og:site_name" content="IntellectualSites Portal" />
-        <meta property="og:image" content="https://i.imgur.com/GfyfMKM.png" />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://intellectualsites.github.io/download/" />
-        <meta property="og:title" content="IntellectualSites Portal" />
-        <meta property="og:description" content="Download releases, dev builds and other prebuild jars of FastAsyncWorldEdit, PlotSquared and addons from here." />
-        <meta name="theme-color" content="#BB2222">
-        <meta name="msapplication-TileColor" content="#BB2222">
-    </head>
-<BODY>
-    <div id=nav>
-        <a class="navbar-brand"> Navigation: </a>
-        <div id=button><a class=navlink href="https://intellectualsites.github.io/download/">Home </a></div>
-        <div id=button><a class=navlink target="_blank" href="https://www.spigotmc.org/members/i-s.79996/#resources">Spigot </a></div>
-        <div id=button><a class=navlink target="_blank" href="https://ci.athion.net/">Jenkins (CI) </a></div>
-        <div id=button><a class=navlink href="https://intellectualsites.github.io/download/sponsors.html">Sponsors</a></div>
-        <div id=button><a class=navlink href="https://intellectualsites.github.io/download/contact.html">Contact Us </a></div>
-        <div id=button><a class=navlink target="_blank" href="https://discord.gg/intellectualsites">Discord </a></div>
-        <a target="_blank" href="https://discord.gg/intellectualsites"><img src="https://img.shields.io/discord/268444645527126017.svg?style=flat-square&maxAge=3600&colorB=7289DA"/></a>
-    </div>                                       
-    <div class="center"><div id=banner><i>IS</i></div></div>
-<div id="main">
-    <h2>
-        Information:
-    </h2>
-    <h3>
-        IntellectualSites is the home of open source projects for and by the minecraft community. Our projects are available for a plenty of platforms, for example Bukkit, Sponge, Forge, NukkitX and others.
-        <br>
-        Alongside plugins and mods, we are developing lots of other open source projects as well. For example custom web frameworks, paste services and asset databases for our projects.
-        <br>
-        Team Members: <a href="https://github.com/Sauilitired">Citymonstret</a>, <a href="https://github.com/dordsor21">dordsor21</a>, <a href="https://github.com/IronApollo">IronApollo</a>, <a href="https://github.com/boy0001">Jesse</a>, <a href="https://github.com/MattBDev">MattBDev</a>, <a href="https://github.com/N0tMyFaultOG">NotMyFault</a> and <a href="https://github.com/RedstoneFuture">RedstoneFuture</a>
-    </h3>
-    <h2>
-    Projects:
-    </h2>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>IntellectualSites downloads</title>
+    <link rel="icon" href="icons/i-s.jpg">
+    <link rel="stylesheet" href="style/default.css">
+</head>
+<body>
+<header>
+    <a class="brand" href="index.html"><img src="icons/i-s.jpg" alt="" width="28" height="28">IntellectualSites</a>
+    <nav>
+        <a href="https://github.com/IntellectualSites">GitHub</a>
+        <a href="https://discord.gg/intellectualsites">Discord</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<main>
+<h1>Downloads</h1>
+    <p class="lead">Get our Minecraft plugins from Modrinth or Spigot. If you run an older server, look in the <a href="#archive">archive</a>.</p>
+
+    <h2>Latest versions</h2>
+    <p class="note">These are the only versions we maintain and support.</p>
     <ul class="rows">
-    <li class="dlbutton"><a href="fawe.html">FastAsyncWorldEdit (FAWE)</a></li>
-    <li class="dlbutton"><a href="favs.html">FastAsyncVoxelSniper (FAVS)</a></li>
-    <li class="dlbutton"><a href="plots.html">PlotSquared (P2)</a></li>
-    <li class="dlbutton"><a href="holoplots.html">HoloPlots - PlotSquared Addon</a></li>
-    <li class="dlbutton"><a href="plot2dynmap.html">Plot2Dynmap - PlotSquared Addon</a></li>
-    <li class="dlbutton"><a href="plotsexpansion.html">PAPI Expansion - PlotSquared Addon</a></li>
-    <li class="dlbutton"><a href="plotwebphp.html">PlotWebPHP - PlotSquared Web Interface</a></li>
-    <li class="dlbutton"><a href="rededit.html">RedEdit</a></li>
-    <li class="dlbutton"><a href="webinterface.html">Schematic Web Interface</a></li>
-    <li class="dlbutton"><a href="heightmaps.html">Heightmap Interface</a></li>
-    <li class="dlbutton"><a href="pasteviewer.html">Paste Viewer</a></li>
-    <li class="dlbutton"><a href="kvantum.html">Kvantum</a></li>
+        <li class="file">
+            <div>
+                <strong>FastAsyncWorldEdit</strong>
+                <span class="muted"><a href="https://github.com/IntellectualSites/FastAsyncWorldEdit">Source code</a></span>
+            </div>
+            <a class="button" href="https://modrinth.com/plugin/fastasyncworldedit" aria-label="Download FastAsyncWorldEdit on Modrinth">Download on Modrinth</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>FastAsyncVoxelSniper</strong>
+                <span class="muted"><a href="https://github.com/IntellectualSites/FastAsyncVoxelSniper">Source code</a></span>
+            </div>
+            <a class="button" href="https://modrinth.com/plugin/fastasyncvoxelsniper" aria-label="Download FastAsyncVoxelSniper on Modrinth">Download on Modrinth</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>PlotSquared</strong>
+                <span class="muted"><a href="https://github.com/IntellectualSites/PlotSquared">Source code</a></span>
+            </div>
+            <a class="button" href="https://www.spigotmc.org/resources/77506/" aria-label="Download PlotSquared on Spigot">Download on Spigot</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>HoloPlots</strong>
+                <span class="muted"><a href="https://github.com/IntellectualSites/HoloPlots">Source code</a></span>
+            </div>
+            <a class="button" href="https://modrinth.com/plugin/holoplots" aria-label="Download HoloPlots on Modrinth">Download on Modrinth</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Plot2Dynmap</strong>
+                <span class="muted"><a href="https://github.com/IntellectualSites/Plot2Dynmap">Source code</a></span>
+            </div>
+            <a class="button" href="https://modrinth.com/plugin/plot2dynmap" aria-label="Download Plot2Dynmap on Modrinth">Download on Modrinth</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>PlotHider</strong>
+                <span class="muted"><a href="https://github.com/IntellectualSites/PlotHider">Source code</a></span>
+            </div>
+            <a class="button" href="https://modrinth.com/plugin/plothider" aria-label="Download PlotHider on Modrinth">Download on Modrinth</a>
+        </li>
     </ul>
-</div>
+
+    <h2 id="archive">Archive</h2>
+    <p class="note">Builds for older versions. They are all unsupported and unmaintained, so avoid them on a production server.</p>
+    <ul class="rows">
+        <li class="file">
+            <div>
+                <strong>FastAsyncWorldEdit</strong>
+                <span class="muted">Builds for most Minecraft versions from 1.8.8 to 1.20.6, Nukkit, Forge and Sponge</span>
+            </div>
+            <a class="button secondary" href="fawe.html" aria-label="Open the FastAsyncWorldEdit archive">Open archive</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>FastAsyncVoxelSniper</strong>
+                <span class="muted">Builds for Minecraft 1.8.8 - 1.12.2 and 1.16.5 - 1.20.6</span>
+            </div>
+            <a class="button secondary" href="favs.html" aria-label="Open the FastAsyncVoxelSniper archive">Open archive</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>PlotSquared</strong>
+                <span class="muted">Builds for Minecraft 1.8 - 1.14, Nukkit and Sponge</span>
+            </div>
+            <a class="button secondary" href="plots.html" aria-label="Open the PlotSquared archive">Open archive</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>HoloPlots</strong>
+                <span class="muted">Builds for Minecraft 1.8 - 1.12.2 and 1.16.5 - 1.20.4</span>
+            </div>
+            <a class="button secondary" href="holoplots.html" aria-label="Open the HoloPlots archive">Open archive</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Plot2Dynmap</strong>
+                <span class="muted">Builds for Minecraft 1.8 - 1.12.2</span>
+            </div>
+            <a class="button secondary" href="plot2dynmap.html" aria-label="Open the Plot2Dynmap archive">Open archive</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>PlotHider</strong>
+                <span class="muted">Builds for Minecraft 1.8 - 1.12.2</span>
+            </div>
+            <a class="button secondary" href="plothider.html" aria-label="Open the PlotHider archive">Open archive</a>
+        </li>
+    </ul>
+
+    <h2>Web tools</h2>
+    <ul class="plain">
+        <li><a href="plotwebphp.html">PlotWebPHP (unmaintained)</a></li>
+        <li><a href="webinterface.html">Schematic web interface</a></li>
+        <li><a href="heightmaps.html">Heightmap interface</a></li>
+        <li><a href="pasteviewer.html">Paste viewer</a></li>
+    </ul>
+
+    <h2>Working on this repository</h2>
+    <ul class="plain">
+        <li>Only builds missing from Modrinth and Spigot go in <code>artifacts/</code>. List each one with its MD5 on the project page.</li>
+        <li>The site is served from the <code>gh-pages</code> branch, with no build step.</li>
+    </ul>
+
+    <h2>Team</h2>
+    <div class="links">
+        <a href="https://github.com/Citymonstret">Citymonstret</a>
+        <a href="https://github.com/dordsor21">dordsor21</a>
+        <a href="https://github.com/IronApollo">IronApollo</a>
+        <a href="https://github.com/boy0001">Jesse</a>
+        <a href="https://github.com/MattBDev">MattBDev</a>
+        <a href="https://github.com/NotMyFault">NotMyFault</a>
+        <a href="https://github.com/RedstoneFuture">RedstoneFuture</a>
+    </div>
+</main>
+<footer>
+    <a href="https://github.com/IntellectualSites/download">Source of this site</a>
+</footer>
 </body>
 </html>

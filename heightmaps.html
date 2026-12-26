@@ -1,105 +1,49 @@
-<HTML>
-    <HEAD>
-        <link rel="icon" href="icons/i-s.jpg">
-        <TITLE>Heightmap Interface</TITLE>
-        <link rel="apple-touch-icon" href="https://i.imgur.com/GfyfMKM.png" />
-        <meta name="description" content="Heightmap Selector for FAWE" />
-        <meta property="og:site_name" content="Heightmap Interface" />
-        <meta property="og:image" content="https://i.imgur.com/GfyfMKM.png" />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://intellectualsites.github.io/download/heightmaps.html" />
-        <meta property="og:title" content="Heightmap Interface" />
-        <meta property="og:description" content="Heightmap Selector for FAWE" />
-        <meta name="theme-color" content="#BB2222">
-        <meta name="msapplication-TileColor" content="#BB2222">
-        <link rel="stylesheet" type="text/css" href="style/default.css">
-        <link rel="stylesheet" type="text/css" href="style/fawe.css">
-        <style>
-</style>
-<script src="script/heightmaps.js"></script>
-<script src="script/default.js"></script>
-    </HEAD>
-    <BODY>
-        <div id=nav>
-            <a class="navbar-brand"> Navigation: </a>
-            <div id=button><a class=navlink href="https://intellectualsites.github.io/download/">Home </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://github.com/IntellectualSites/HeightMap/settings">Report Issue </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://github.com/IntellectualSites/HeightMap">Source </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://discord.gg/intellectualsites">Discord </a></div>
-        </div>
-        <div id=banner>Heightmap Interface</div>
-        <h1>
-            <div class="goo" style="background:#CCC">
-                <div class="b-select-wrap">
-                    <select id="version_select" name="nameValueSelect" class="b-select" onchange="generateLinks();"></select>
-                </div>
-                Installation
-            </div>
-        </h1>
-        <div id="main">
-            <h2>
-                What is the Heightmap Interface?
-                <br>
-                The Heightmap Interface is an interactive heightmap viwer and selector for <a href="https://intellectualsites.github.io/download/fawe.html">Fawe</a>.
-                <ul>
-                        <h3>
-                        <li>You can browse and preview heightmaps online</a></li>
-                        <li>The interface allows you to copy the command into your clipboard</li>
-                        <li>Easy to setup and maintain</li>
-                        <li>Supports browsable folders</li>
-                        <li>Fully customizable</li>
-                        <li>And lots of more features! Check the source</li>
-                        </h3>
-                    </ul>
-                    Here is a screenshot of it's default look:
-                    <br>
-                    <img width="560" height="315" src="https://camo.githubusercontent.com/9302718133389ab95e62a491d5c4fd8433454d36/68747470733a2f2f692e696d6775722e636f6d2f574b7775426c4f2e6a7067"></img>
-            <ol>
-                <li>
-                    <h2>
-                        <div>Download the Heightmap Interface</div>
-                    </h2>
-                    <h3>
-                        <ul id="download">
-                            <noscript><li class="dlbutton"><a href="http://ci.athion.net/view/%20%20PlotSquared%20/">From ci.athion.net</li></noscript>
-                        </ul>
-                    </h3>
-                </li>
-                <h3>
-                    <ul id="dependencies">
-						<noscript><li class="dlbutton"><a href="https://github.com/IntellectualSites/plotupload/archive/master.zip">PlotUpload - Web interface that supports multiple servers</li></noscript>
-						<noscript><li class="dlbutton"><a href="https://github.com/IntellectualSites/plotwebphp/archive/master.zip">PlotWebPHP - Web interface that supports plot searching</li></noscript>
-                    </ul>
-                </h3>
-                <li>
-                    <h2>
-                        <div>Configure the Heightmap interface</div>
-                    </h2>
-                </li>
-                <h3>
-                    <ul>
-                        <li class="label">The zip contains a README.md with setup instructions.</li>
-                    </ul>
-                </h3>
-                <li>
-                    <h2>
-                        <div>If you have any questions, or just want to chat, you can join the Discord channel:</div>
-                    </h2>
-                    <ul>
-                        <iframe src="https://discordapp.com/widget?id=268444645527126017&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>
-                    </ul>
-                </li>
-                <li>
-                    <h2>
-                        <noscript><li class="dlbutton"><a href="https://discord.gg/intellectualsites">#IntellectualSites @ Discord</a></li></noscript>
-                        <div>If you want to show your appreciation, donations or a constructive <a href="https://www.spigotmc.org/resources/13932/">review</a> are always welcome:</div>
-                    </h2>
-                    <ul>
-                        <li class="dlbutton"><a href="https://github.com/sponsors/IntellectualSites">Donate: GitHub Sponsors</a></li>
-                    </ul>
-                </li>
-            </ol>
-            <h2>
-        </div>
-    </BODY>
-</HTML>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Heightmap interface</title>
+    <link rel="icon" href="icons/i-s.jpg">
+    <link rel="stylesheet" href="style/default.css">
+</head>
+<body>
+<header>
+    <a class="brand" href="index.html"><img src="icons/i-s.jpg" alt="" width="28" height="28">IntellectualSites</a>
+    <nav>
+        <a href="https://github.com/IntellectualSites">GitHub</a>
+        <a href="https://discord.gg/intellectualsites">Discord</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<main>
+<h1>Heightmap interface</h1>
+    <p class="lead">An interactive heightmap viewer and selector for <a href="fawe.html">FastAsyncWorldEdit</a>.</p>
+    <div class="links">
+        <a href="https://intellectualsites.github.io/HeightMap/">Demo</a>
+        <a href="https://github.com/IntellectualSites/HeightMap">Source</a>
+        <a href="https://github.com/IntellectualSites/HeightMap/issues">Issues</a>
+    </div>
+    <img src="images/heightmaps.jpg" alt="Default look of the heightmap interface" loading="lazy">
+
+    <h2>Download</h2>
+    <ul class="downloads">
+        <li><a href="https://github.com/IntellectualSites/HeightMap/archive/main.zip">Download the heightmap interface</a></li>
+    </ul>
+    <p>The zip contains a README.md with setup instructions.</p>
+
+    <h2>Features</h2>
+    <ul class="plain">
+        <li>Browse and preview heightmaps online</li>
+        <li>Copy the matching command to your clipboard</li>
+        <li>Supports browsable folders</li>
+        <li>Easy to set up and customize</li>
+    </ul>
+</main>
+<footer>
+    <a href="https://github.com/IntellectualSites/download">Source of this site</a>
+</footer>
+</body>
+</html>

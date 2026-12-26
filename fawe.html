@@ -1,111 +1,177 @@
-<HTML>
-    <HEAD>
-        <link rel="icon" href="icons/fawe.png">
-        <TITLE>FastAsyncWorldEdit</TITLE>
-	    <link rel="apple-touch-icon" href="https://i.imgur.com/nC5KBxM.png" />
-        <meta name="description" content="Blazingly fast world manipulation for artists, builders and everyone else. Available for Bukkit, Sponge, Forge and NukkitX." />
-        <meta property="og:site_name" content="FastAsyncWorldEdit" />
-        <meta property="og:image" content="https://i.imgur.com/nC5KBxM.png" />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://intellectualsites.github.io/download/fawe.html" />
-        <meta property="og:title" content="FastAsyncWorldEdit" />
-        <meta property="og:description" content="Blazingly fast world manipulation for artists, builders and everyone else. Available for Bukkit, Sponge, Forge and NukkitX." />
-        <meta name="theme-color" content="#BB2222">
-        <meta name="msapplication-TileColor" content="#BB2222">
-        <link rel="stylesheet" type="text/css" href="style/default.css">
-        <link rel="stylesheet" type="text/css" href="style/fawe.css">
-        <style>
-</style>
-<script src="script/fawe.js"></script>
-<script src="script/default.js"></script>
-    </HEAD>
-    <BODY>
-        <div id=nav>
-            <a class="navbar-brand"> Navigation: </a>
-            <div id=button><a class=navlink href="https://intellectualsites.github.io/download/">Home </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://www.spigotmc.org/resources/fast-async-worldedit-voxelsniper.13932/">Spigot </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://github.com/IntellectualSites/FastAsyncWorldEdit-Documentation/wiki">Wiki </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://github.com/IntellectualSites/FastAsyncWorldEdit/issues/new/choose">Report Issue </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://github.com/IntellectualSites/FastAsyncWorldEdit">Source </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://ci.athion.net/view/%20%20FastAsyncWorldEdit/">Jenkins (CI) </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://discord.gg/intellectualsites">Discord </a></div>
-            <a target="_blank" href="https://discord.gg/intellectualsites"><img defer-src="https://img.shields.io/discord/268444645527126017.svg?style=flat-square&maxAge=3600&colorB=7289DA"/></a>
-            <a target="_blank" href="https://www.spigotmc.org/resources/fast-async-worldedit-voxelsniper.13932/"><img defer-src="https://img.shields.io/badge/dynamic/json.svg?url=https://api.spiget.org/v2/resources/13932&label=Spigot-Downloads&query=$.downloads&colorB=ee8a18&style=flat-square&maxAge=3600"/></a>
-            <a target="_blank" href="https://www.spigotmc.org/resources/fast-async-worldedit-voxelsniper.13932/"><img defer-src="https://img.shields.io/badge/dynamic/json.svg?url=https://api.spiget.org/v2/resources/13932&label=Rating&query=$.rating.average&colorB=00AB66&style=flat-square&maxAge=3600"/></a>
-        </div>
-        <div id=banner>FAWE</div>
-        <h1>
-            <div class="goo" style="background:#CCC">
-                <div class="b-select-wrap">
-                    <select id="version_select" name="nameValueSelect" class="b-select" onchange="generateLinks();"></select>
-                </div>
-                Select Version
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>FastAsyncWorldEdit</title>
+    <link rel="icon" href="icons/fawe.png">
+    <link rel="stylesheet" href="style/default.css">
+    <script src="script/verify.js" defer></script>
+</head>
+<body>
+<header>
+    <a class="brand" href="index.html"><img src="icons/i-s.jpg" alt="" width="28" height="28">IntellectualSites</a>
+    <nav>
+        <a href="https://github.com/IntellectualSites">GitHub</a>
+        <a href="https://discord.gg/intellectualsites">Discord</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<main>
+<h1>FastAsyncWorldEdit</h1>
+    <p><a class="button" href="https://modrinth.com/plugin/fastasyncworldedit">Download supported builds</a></p>
+    <div class="links">
+        <a href="https://github.com/IntellectualSites/FastAsyncWorldEdit">Source</a>
+        <a href="https://github.com/IntellectualSites/FastAsyncWorldEdit/issues">Issues</a>
+        <a href="https://intellectualsites.gitbook.io/fastasyncworldedit">Docs</a>
+    </div>
+
+    <h2>Archive</h2>
+    <p class="notice"><strong>All builds shown here are unmaintained and unsupported.</strong> Check <a href="https://modrinth.com/plugin/fastasyncworldedit">Modrinth</a> for supported builds and project info.</p>
+    <ul class="rows">
+        <li class="file">
+            <div>
+                <strong>Minecraft 1.20.2 - 1.20.6</strong>
+                <span class="muted">FAWE 2.15.1</span>
             </div>
-        </h1>
-        <div id="main">
-            <h2>
-                    <ol>
-                <li>
-                    <h2>
-                        <div>Download FastAsyncWorldEdit (FAWE)
-                        </div>
-                    </h2>
-                    <h3 class="label script">Please ensure the correct platform & version is selected above.
-                        <br>
-                        Versions labeled as "Spigot" run on PaperMC as well.
-                        <br>
-                        Versions up to and including 1.20.1, as well as 1.21.3, are classified as legacy and receive no support.
-                    </h3>
-                    <h3>
-                        <ul id="download">
-                            <noscript><li class="dlbutton"><a href="http://ci.athion.net/view/%20%20FastAsyncWorldEdit%20+%20FAVS/">From ci.athion.net</li></noscript>
-                        </ul>
-                    </h3>
-                </li>
-                <li>
-                    <h2>
-                        <div>Download any optional dependencies</div>
-                    </h2>
-                </li>
-                <h3>
-                    <ul id="dependencies">			
-                        <noscript><li class="dlbutton"><a href="https://intellectualsites.github.io/download/webinterface.html">Web interface (Instead of using the public one)</li></noscript>
-                        <noscript><li class="dlbutton"><a href="https://intellectualsites.github.io/download/heightmaps.html">Heightmap Interface</li></noscript>
-						<noscript><li class="dlbutton"><a href="https://github.com/fromgate/DbLib/releases/download/0.2.3/DbLib.jar">DBLib - Nukkit database bindings</li></noscript>
-                    </ul>
-                </h3>
-                <li>
-                    <h2>
-                        <div>Configure the plugin + Give players the required permissions</div>
-                    </h2>
-                </li>
-                <h3>
-                    <ul>
-                        <li class="label">You can find the config file at: <span id="config_path"></span>/FastAsyncWorldEdit/config.yml</li>
-                        <li class="dlbutton"><a href="https://github.com/IntellectualSites/FastAsyncWorldEdit-Documentation/wiki/Permissions">General FAWE Permissions</a></li>
-                        <li class="dlbutton"><a href="https://github.com/IntellectualSites/FastAsyncWorldEdit-Documentation/wiki/Main-Commands-and-Permissions">FAWE Commands / Command Permissions</a></li>
-                    </ul>
-                </h3>
-                <li>
-                    <h2>
-                        <div>If you have any questions, or just want to chat, you can join the Discord channel:</div>
-                    </h2>
-                    <ul>
-                        <noscript><li class="dlbutton"><a href="https://discord.gg/intellectualsites">#IntellectualSites @ Discord</a></li></noscript>
-                        <iframe class="script" defer-src="https://discordapp.com/widget?id=268444645527126017&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>
-                    </ul>
-                    
-                </li>
-                <li>
-                    <h2>
-                        <div>If you want to show your appreciation, donations or a constructive <a href="https://www.spigotmc.org/resources/13932/">review</a> are always welcome:</div>
-                    </h2>
-                    <ul>
-                        <li class="dlbutton"><a href="https://github.com/sponsors/IntellectualSites">Donate: GitHub Sponsors</a></li>
-                    </ul>
-                </li>
-            </ol>
-            <h2>
-        </div>
-    </BODY>
-</HTML>
+            <a class="button secondary" href="https://modrinth.com/plugin/fastasyncworldedit/version/aHaLro72" aria-label="Get FAWE 2.15.1 on Modrinth">Get on Modrinth</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Minecraft 1.19.4 - 1.20.1</strong>
+                <span class="muted">FAWE 2.11.0</span>
+            </div>
+            <a class="button secondary" href="https://modrinth.com/plugin/fastasyncworldedit/version/CyUQUWfI" aria-label="Get FAWE 2.11.0 on Modrinth">Get on Modrinth</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Minecraft 1.18.2</strong>
+                <span class="muted">FAWE 2.9.2</span>
+            </div>
+            <a class="button secondary" href="https://modrinth.com/plugin/fastasyncworldedit/version/YSQCH9EW" aria-label="Get FAWE 2.9.2 on Modrinth">Get on Modrinth</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Minecraft 1.17.1</strong>
+                <span class="muted">FAWE 2.8.4</span>
+            </div>
+            <a class="button secondary" href="https://modrinth.com/plugin/fastasyncworldedit/version/ZPftt4jq" aria-label="Get FAWE 2.8.4 on Modrinth">Get on Modrinth</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Minecraft 1.16.5</strong>
+                <span class="muted">FAWE 2.8.2</span>
+            </div>
+            <a class="button secondary" href="https://modrinth.com/plugin/fastasyncworldedit/version/3Ol5px08" aria-label="Get FAWE 2.8.2 on Modrinth">Get on Modrinth</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Minecraft 1.14.4</strong>
+                <span class="muted">FastAsyncWorldEdit-1.14-361.jar, 11.6 MB</span>
+                <span class="muted">MD5 <code>db0078cbda7df8bb86280fb2bef2d45f</code></span>
+                <span class="muted">Delete your FastAsyncWorldEdit folder when updating from an earlier version.</span>
+            </div>
+            <a class="button secondary" href="artifacts/Fawe/FastAsyncWorldEdit-1.14-361.jar" aria-label="Download FastAsyncWorldEdit-1.14-361.jar" download>Download</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Minecraft 1.13.2</strong>
+                <span class="muted">FastAsyncWorldEdit-1.13-45.jar, 10.0 MB</span>
+                <span class="muted">MD5 <code>a884d48d5de0bf7b0ec2479ba4a3704e</code></span>
+                <span class="muted">Delete your FastAsyncWorldEdit folder when updating from an earlier version.</span>
+            </div>
+            <a class="button secondary" href="artifacts/Fawe/FastAsyncWorldEdit-1.13-45.jar" aria-label="Download FastAsyncWorldEdit-1.13-45.jar" download>Download</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Minecraft 1.8.8 - 1.12.2</strong>
+                <span class="muted">FastAsyncWorldEdit-bukkit-21.03.26-5ff3a9b-1286-22.3.9.jar, 5.5 MB</span>
+                <span class="muted">MD5 <code>0c0eb50a228ef8ba26f015553d2690d7</code></span>
+            </div>
+            <a class="button secondary" href="artifacts/Fawe/FastAsyncWorldEdit-bukkit-21.03.26-5ff3a9b-1286-22.3.9.jar" aria-label="Download FastAsyncWorldEdit-bukkit-21.03.26-5ff3a9b-1286-22.3.9.jar" download>Download</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Nukkit</strong>
+                <span class="muted">FastAsyncWorldEdit-nukkit-19.11.13-5505943-1282-22.3.5.jar, 8.7 MB</span>
+                <span class="muted">MD5 <code>5f670d58c9c418c4473387ab2610f9b7</code></span>
+                <span class="muted">Needs <a href="https://github.com/fromgate/DbLib/releases/download/0.2.3/DbLib.jar">DbLib</a>.</span>
+            </div>
+            <a class="button secondary" href="artifacts/Fawe/FastAsyncWorldEdit-nukkit-19.11.13-5505943-1282-22.3.5.jar" aria-label="Download FastAsyncWorldEdit-nukkit-19.11.13-5505943-1282-22.3.5.jar" download>Download</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Forge 1.12</strong>
+                <span class="muted">FastAsyncWorldEdit-forge112-19.11.13-5505943-1282-22.3.5.jar, 5.3 MB</span>
+                <span class="muted">MD5 <code>a1ca8b7fce8bcbf0aa1488582385b174</code></span>
+                <span class="muted">Needs <a href="https://minecraft.curseforge.com/projects/worldedit/files/2460570">WorldEdit</a> in the mods folder.</span>
+            </div>
+            <a class="button secondary" href="artifacts/Fawe/FastAsyncWorldEdit-forge112-19.11.13-5505943-1282-22.3.5.jar" aria-label="Download FastAsyncWorldEdit-forge112-19.11.13-5505943-1282-22.3.5.jar" download>Download</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Forge 1.11</strong>
+                <span class="muted">FastAsyncWorldEdit-forge111-19.11.13-5505943-1282-22.3.5.jar, 5.3 MB</span>
+                <span class="muted">MD5 <code>a388d4519804c680c339abdfd8e1346d</code></span>
+                <span class="muted">Needs <a href="https://minecraft.curseforge.com/projects/worldedit/files/2355945">WorldEdit</a> in the mods folder.</span>
+            </div>
+            <a class="button secondary" href="artifacts/Fawe/FastAsyncWorldEdit-forge111-19.11.13-5505943-1282-22.3.5.jar" aria-label="Download FastAsyncWorldEdit-forge111-19.11.13-5505943-1282-22.3.5.jar" download>Download</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Forge 1.10</strong>
+                <span class="muted">FastAsyncWorldEdit-forge110-19.11.13-5505943-1282-22.3.5.jar, 5.3 MB</span>
+                <span class="muted">MD5 <code>9965fb24aa7676043c75fe0d7c39d61b</code></span>
+                <span class="muted">Needs <a href="https://minecraft.curseforge.com/projects/worldedit/files/2328371">WorldEdit</a> in the mods folder.</span>
+            </div>
+            <a class="button secondary" href="artifacts/Fawe/FastAsyncWorldEdit-forge110-19.11.13-5505943-1282-22.3.5.jar" aria-label="Download FastAsyncWorldEdit-forge110-19.11.13-5505943-1282-22.3.5.jar" download>Download</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Forge 1.9.4</strong>
+                <span class="muted">FastAsyncWorldEdit-forge194-19.11.13-5505943-1282-22.3.5.jar, 5.3 MB</span>
+                <span class="muted">MD5 <code>7603c42df206e2b30c49808eb93a5d18</code></span>
+                <span class="muted">Needs <a href="https://minecraft.curseforge.com/projects/worldedit/files/2309681">WorldEdit</a> in the mods folder.</span>
+            </div>
+            <a class="button secondary" href="artifacts/Fawe/FastAsyncWorldEdit-forge194-19.11.13-5505943-1282-22.3.5.jar" aria-label="Download FastAsyncWorldEdit-forge194-19.11.13-5505943-1282-22.3.5.jar" download>Download</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Forge 1.8.9</strong>
+                <span class="muted">FastAsyncWorldEdit-forge189-19.11.13-5505943-1282-22.3.5.jar, 5.3 MB</span>
+                <span class="muted">MD5 <code>62c3da5a7dce2bcbdf4a189f50682aab</code></span>
+                <span class="muted">Needs <a href="https://minecraft.curseforge.com/projects/worldedit/files/2275930">WorldEdit</a> in the mods folder.</span>
+            </div>
+            <a class="button secondary" href="artifacts/Fawe/FastAsyncWorldEdit-forge189-19.11.13-5505943-1282-22.3.5.jar" aria-label="Download FastAsyncWorldEdit-forge189-19.11.13-5505943-1282-22.3.5.jar" download>Download</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Sponge 1.12</strong>
+                <span class="muted">FastAsyncWorldEdit-sponge112-21.03.26-5ff3a9b-1286-22.3.9.jar, 6.3 MB</span>
+                <span class="muted">MD5 <code>19e8d3feb00c6bace71792c0195872b4</code></span>
+            </div>
+            <a class="button secondary" href="artifacts/Fawe/FastAsyncWorldEdit-sponge112-21.03.26-5ff3a9b-1286-22.3.9.jar" aria-label="Download FastAsyncWorldEdit-sponge112-21.03.26-5ff3a9b-1286-22.3.9.jar" download>Download</a>
+        </li>
+        <li class="file">
+            <div>
+                <strong>Sponge 1.11</strong>
+                <span class="muted">FastAsyncWorldEdit-sponge111-21.03.26-5ff3a9b-1286-22.3.9.jar, 6.3 MB</span>
+                <span class="muted">MD5 <code>bcc5422756b8e49a89e7ca4df0ff8cd5</code></span>
+            </div>
+            <a class="button secondary" href="artifacts/Fawe/FastAsyncWorldEdit-sponge111-21.03.26-5ff3a9b-1286-22.3.9.jar" aria-label="Download FastAsyncWorldEdit-sponge111-21.03.26-5ff3a9b-1286-22.3.9.jar" download>Download</a>
+        </li>
+    </ul>
+
+    <h2>Optional add-ons</h2>
+    <ul class="plain">
+        <li><a href="webinterface.html">Schematic web interface</a></li>
+        <li><a href="heightmaps.html">Heightmap interface</a></li>
+    </ul>
+</main>
+<footer>
+    <a href="https://github.com/IntellectualSites/download">Source of this site</a>
+</footer>
+</body>
+</html>

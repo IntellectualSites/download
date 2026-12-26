@@ -1,98 +1,45 @@
-<HTML>
-    <HEAD>
-        <link rel="icon" href="icons/plots.png">
-        <TITLE>Plot2Dynmap</TITLE>
-        <link rel="apple-touch-icon" href="https://i.imgur.com/HUvr2pw.png" />
-        <meta name="description" content="Adds a marker around claimed PlotSquared plots in the dynmap interface." />
-        <meta property="og:site_name" content="Plot2Dynmap" />
-        <meta property="og:image" content="https://i.imgur.com/HUvr2pw.png" />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://intellectualsites.github.io/download/plot2dynmap.html" />
-        <meta property="og:title" content="Plot2Dynmap" />
-        <meta property="og:description" content="Adds a marker around claimed PlotSquared plots in the dynmap interface." />
-        <meta name="theme-color" content="#46B739">
-        <meta name="msapplication-TileColor" content="#46B739">
-        <link rel="stylesheet" type="text/css" href="style/default.css">
-        <link rel="stylesheet" type="text/css" href="style/plots.css">
-        <style>
-</style>
-<script src="script/plot2dynmap.js"></script>
-<script src="script/default.js"></script>
-    </HEAD>
-    <BODY>
-        <div id=nav>
-            <a class="navbar-brand"> Navigation: </a>
-            <div id=button><a class=navlink href="https://intellectualsites.github.io/download/">Home </a></div>
-            <div id=button><a class=navlink target="_blank" target="_blank" href="https://www.spigotmc.org/resources/plot2dynmap.1292/">Spigot </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://github.com/IntellectualSites/plot2dynmap/issues">Report Issue </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://github.com/IntellectualSites/plot2dynmap">Source </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://ci.athion.net/job/Plot2Dynmap/">Jenkins (CI) </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://discord.gg/intellectualsites">Discord </a></div>
-        </div>
-        <div id=banner data-text="Plot2Dynmap">Plot2Dynmap</div>
-        <h1>
-            <div class="goo" style="background:#CCC">
-                <div class="b-select-wrap">
-                    <select id="version_select" name="nameValueSelect" class="b-select" onchange="generateLinks();"></select>
-                </div>
-                Installation
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Plot2Dynmap</title>
+    <link rel="icon" href="icons/plots.png">
+    <link rel="stylesheet" href="style/default.css">
+</head>
+<body>
+<header>
+    <a class="brand" href="index.html"><img src="icons/i-s.jpg" alt="" width="28" height="28">IntellectualSites</a>
+    <nav>
+        <a href="https://github.com/IntellectualSites">GitHub</a>
+        <a href="https://discord.gg/intellectualsites">Discord</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<main>
+<h1>Plot2Dynmap</h1>
+    <p><a class="button" href="https://modrinth.com/plugin/plot2dynmap">Download supported builds</a></p>
+    <div class="links">
+        <a href="https://github.com/IntellectualSites/Plot2Dynmap">Source</a>
+        <a href="https://github.com/IntellectualSites/Plot2Dynmap/issues">Issues</a>
+    </div>
+
+    <h2>Archive</h2>
+    <p class="notice"><strong>All builds shown here are unmaintained and unsupported.</strong> Check <a href="https://modrinth.com/plugin/plot2dynmap">Modrinth</a> for supported builds and project info.</p>
+    <ul class="rows">
+        <li class="file">
+            <div>
+                <strong>Minecraft 1.8 - 1.12.2</strong>
+                <span class="muted">Plot2Dynmap 4.1</span>
             </div>
-        </h1>
-        <div id="main">
-            <h2>
-                What is Plot2Dynmap?
-                <br>
-                Plot2Dynmap adds a marker around claimed PlotSquared plots in the dynmap interface. A simple mouseover will show more detailed information.
-                <br>
-                    Here is a screenshot of the default layout:
-                    <br>
-                    <img width="560" height="315" src="https://i.imgur.com/DQ1YJA5.png"></img>
-            <ol>
-                <li>
-                    <h2>
-                        <div>Download HoloPlots</div>
-                    </h2>
-                    <h3>
-                        <ul id="download">
-                            <noscript><li class="dlbutton"><a href="http://ci.athion.net/view/%20%20PlotSquared%20/">From ci.athion.net</li></noscript>
-                        </ul>
-                    </h3>
-                </li>
-                <h3>
-                    <ul id="dependencies">
-						<noscript><li class="dlbutton"><a href="https://github.com/IntellectualSites/plotupload/archive/master.zip">PlotUpload - Web interface that supports multiple servers</li></noscript>
-						<noscript><li class="dlbutton"><a href="https://github.com/IntellectualSites/plotwebphp/archive/master.zip">PlotWebPHP - Web interface that supports plot searching</li></noscript>
-                    </ul>
-                </h3>
-                <li>
-                    <h2>
-                        <div>Configure Plot2Dynmap</div>
-                    </h2>
-                </li>
-                <h3>
-                    <ul>
-                        <li class="label">You can find the config file at /plugins/Plot2Dynmap/config.yml</li>
-                    </ul>
-                </h3>
-                <li>
-                    <h2>
-                        <div>If you have any questions, or just want to chat, you can join the Discord channel:</div>
-                    </h2>
-                    <ul>
-                        <iframe src="https://discordapp.com/widget?id=268444645527126017&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>
-                    </ul>
-                </li>
-                <li>
-                    <h2>
-                        <noscript><li class="dlbutton"><a href="https://discord.gg/intellectualsites">#IntellectualSites @ Discord</a></li></noscript>
-                        <div>If you want to show your appreciation, donations or a constructive <a href="https://www.spigotmc.org/resources/13932/">review</a> are always welcome:</div>
-                    </h2>
-                    <ul>
-                        <li class="dlbutton"><a href="https://github.com/sponsors/IntellectualSites">Donate: GitHub Sponsors</a></li>
-                    </ul>
-                </li>
-            </ol>
-            <h2>
-        </div>
-    </BODY>
-</HTML>
+            <a class="button secondary" href="https://www.spigotmc.org/resources/plot2dynmap.1292/download?version=98391" aria-label="Get Plot2Dynmap 4.1 on Spigot">Get on Spigot</a>
+        </li>
+    </ul>
+</main>
+<footer>
+    <a href="https://github.com/IntellectualSites/download">Source of this site</a>
+</footer>
+</body>
+</html>

@@ -1,109 +1,51 @@
-<HTML>
-    <HEAD>
-        <link rel="icon" href="icons/i-s.jpg">
-        <TITLE>Schematic Web Interface</TITLE>
-        <link rel="apple-touch-icon" href="https://i.imgur.com/GfyfMKM.png" />
-        <meta name="description" content="Upload or download schematics anonymously supporting all kinds of schematics." />
-        <meta property="og:site_name" content="Schematic Web Interface" />
-        <meta property="og:image" content="https://i.imgur.com/GfyfMKM.png" />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://intellectualsites.github.io/download/webinterface.html" />
-        <meta property="og:title" content="Schematic Web Interface" />
-        <meta property="og:description" content="Upload or download schematics anonymously supporting all kinds of schematics." />
-        <meta name="theme-color" content="#BB2222">
-        <meta name="msapplication-TileColor" content="#BB2222">
-        <link rel="stylesheet" type="text/css" href="style/default.css">
-        <link rel="stylesheet" type="text/css" href="style/fawe.css">
-        <style>
-</style>
-<script src="script/webinterface.js"></script>
-<script src="script/default.js"></script>
-    </HEAD>
-    <BODY>
-        <div id=nav>
-            <a class="navbar-brand"> Navigation: </a>
-            <div id=button><a class=navlink href="https://intellectualsites.github.io/download/">Home </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://github.com/IntellectualSites/plotupload/issues">Report Issue </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://github.com/IntellectualSites/plotupload">Source </a></div>
-            <div id=button><a class=navlink target="_blank" href="https://discord.gg/intellectualsites">Discord </a></div>
-            <a target="_blank" href="https://discord.gg/intellectualsites"><img defer-src="https://img.shields.io/discord/268444645527126017.svg?style=flat-square&maxAge=3600&colorB=7289DA"/></a>
-        </div>
-        <div id=banner>Web Interface</div>
-        <h1>
-            <div class="goo" style="background:#CCC">
-                <div class="b-select-wrap">
-                    <select id="version_select" name="nameValueSelect" class="b-select" onchange="generateLinks();"></select>
-                </div>
-                Installation
-            </div>
-        </h1>
-        <div id="main">
-            <h2>
-                What is the Schematic Web Interface?
-                <br>
-                The schematic web interface is a place to upload or download, manage and maintain schematics for your network.
-                <ul>
-                        <h3>
-                        <li>Downloads/Uploads are entirely unlisted/anonymous</a></li>
-                        <li>You can run it on a different machine to your server</li>
-                        <li>You can connect multiple servers to the same web interface</li>
-                        <li>You can upload files from your computer</li>
-                        <li>You can upload files by using FAWE's build in command //download</li>
-                        <li>Supports multiple formats (MCA/Schematic/Schem)</li>
-                        <li>You can delete a file after you download it</li>
-                        <li>You can customize the entire interface.</li>
-                        <li>And lots of more features! Check the source</li>
-                        </h3>
-                    </ul>
-                    Here is a screenshot of its default look:
-                    <br>
-                    <img width="560" height="315" src="https://i.imgur.com/w4xjQ2F.png"></img>
-            <ol>
-                <li>
-                    <h2>
-                        <div>Download the Web Interface</div>
-                    </h2>
-                    <h3>
-                        <ul id="download">
-                            <noscript><li class="dlbutton"><a href="http://ci.athion.net/view/%20%20PlotSquared%20/">From ci.athion.net</li></noscript>
-                        </ul>
-                    </h3>
-                </li>
-                <h3>
-                    <ul id="dependencies">
-						<noscript><li class="dlbutton"><a href="https://github.com/boy0001/plotupload/archive/master.zip">PlotUpload - Web interface that supports multiple servers</li></noscript>
-						<noscript><li class="dlbutton"><a href="https://github.com/IntellectualSites/plotwebphp/archive/master.zip">PlotWebPHP - Web interface that supports plot searching</li></noscript>
-                    </ul>
-                </h3>
-                <li>
-                    <h2>
-                        <div>Configure the Web Interface</div>
-                    </h2>
-                </li>
-                <h3>
-                    <ul>
-                        <li class="label">The zip contains a README.md with setup instructions.</li>
-                    </ul>
-                </h3>
-                <li>
-                    <h2>
-                        <div>If you have any questions, or just want to chat, you can join the Discord channel:</div>
-                    </h2>
-                    <ul>
-                        <iframe src="https://discordapp.com/widget?id=268444645527126017&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>
-                    </ul>
-                </li>
-                <li>
-                    <h2>
-                        <noscript><li class="dlbutton"><a href="https://discord.gg/intellectualsites">#IntellectualSites @ Discord</a></li></noscript>
-                        <div>If you want to show your appreciation, donations or a constructive <a href="https://www.spigotmc.org/resources/13932/">review</a> are always welcome:</div>
-                    </h2>
-                    <ul>
-                        <li class="dlbutton"><a href="https://github.com/sponsors/IntellectualSites">Donate: GitHub Sponsors</a></li>
-                    </ul>
-                </li>
-            </ol>
-            <h2>
-        </div>
-    </BODY>
-</HTML>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Schematic web interface</title>
+    <link rel="icon" href="icons/i-s.jpg">
+    <link rel="stylesheet" href="style/default.css">
+</head>
+<body>
+<header>
+    <a class="brand" href="index.html"><img src="icons/i-s.jpg" alt="" width="28" height="28">IntellectualSites</a>
+    <nav>
+        <a href="https://github.com/IntellectualSites">GitHub</a>
+        <a href="https://discord.gg/intellectualsites">Discord</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<main>
+<h1>Schematic web interface</h1>
+    <p class="lead">Upload, download and manage schematics for your network on your own web server.</p>
+    <div class="links">
+        <a href="https://github.com/IntellectualSites/plotupload">Source</a>
+        <a href="https://github.com/IntellectualSites/plotupload/issues">Issues</a>
+    </div>
+    <img src="images/webinterface.png" alt="Default look of the schematic web interface" loading="lazy">
+
+    <h2>Download</h2>
+    <ul class="downloads">
+        <li><a href="https://github.com/IntellectualSites/plotupload/archive/master.zip">Download the web interface</a></li>
+    </ul>
+    <p>The zip contains a README.md with setup instructions.</p>
+
+    <h2>Features</h2>
+    <ul class="plain">
+        <li>Uploads and downloads are unlisted and anonymous</li>
+        <li>Runs on a different machine than your server</li>
+        <li>Connects several servers to one interface</li>
+        <li>Takes files from your computer or from FAWE's <code>//download</code> command</li>
+        <li>Supports MCA, Schematic and Schem files</li>
+        <li>Files can be deleted after downloading</li>
+        <li>The whole interface can be customized</li>
+    </ul>
+</main>
+<footer>
+    <a href="https://github.com/IntellectualSites/download">Source of this site</a>
+</footer>
+</body>
+</html>
